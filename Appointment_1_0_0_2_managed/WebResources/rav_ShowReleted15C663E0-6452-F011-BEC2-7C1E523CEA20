@@ -1,0 +1,41 @@
+function ShowReleted(e) {
+            formContext = Xrm.Page;
+ 
+    top.formContext = e;
+
+    // Define dialog parameters
+    var pageInput = {
+        pageType: "webresource",
+        webresourceName: "rav_AppointmentBooking",
+    };
+    // Define dialog options
+    var option = {
+target:2,
+position: 1,
+        height: {value:900,
+unit:"px"
+},
+        width: {value:800,
+unit:"px"
+},
+    };
+ 
+ 
+   Xrm.Navigation.navigateTo(pageInput, option).then(
+            function (returnValue) {
+                //debugger;
+                //returnValue is blank when "Cancel" button is clicked 
+                if (!returnValue) {
+                    return;
+                }
+                else {
+                    return returnValue;
+                }
+                console.log(returnValue);
+            },
+            function (e) {
+                //put your error handler here 
+            }
+        );
+ 
+}

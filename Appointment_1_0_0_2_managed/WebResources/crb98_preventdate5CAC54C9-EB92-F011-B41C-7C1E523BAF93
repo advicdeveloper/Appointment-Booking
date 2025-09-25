@@ -1,0 +1,20 @@
+function preventPastDate(executionContext) {
+    var formcontext = executionContext.getFormContext();
+
+    var datefiled = formcontext.getAttribute("rav_appointmentdate");
+    var selectedDate  = datefiled.getValue();
+
+    if(selectedDate){
+        var today = new Date();
+         today.setHours(0,0,0,0);
+
+         if(selectedDate < today){
+            datefiled.setValue(null);
+            Xrm.Navigation.openAlertDialog({
+                title: "Invalid Date",
+                text: "You cannot select a past date. Please choose today or a future date."
+            })
+         }
+    }
+
+}

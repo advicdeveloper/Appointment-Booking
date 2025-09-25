@@ -1,0 +1,12 @@
+function disableFieldsOnSave(executionContext) {
+    var formContext = executionContext.getFormContext();
+
+    var fieldsToDisable = ["rav_appointmentdate", "rav_appointmenttime"];
+
+    fieldsToDisable.forEach(function (fieldName) {
+        var control = formContext.getControl(fieldName);
+        if (control) {
+            control.setDisabled(true);
+        }
+    });
+}

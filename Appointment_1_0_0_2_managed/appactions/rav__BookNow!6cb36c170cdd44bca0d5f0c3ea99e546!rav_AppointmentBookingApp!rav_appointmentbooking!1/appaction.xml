@@ -1,0 +1,31 @@
+<appaction uniquename="rav__BookNow!6cb36c170cdd44bca0d5f0c3ea99e546!rav_AppointmentBookingApp!rav_appointmentbooking!1">
+  <appmoduleid>
+    <uniquename>rav_AppointmentBookingApp</uniquename>
+  </appmoduleid>
+  <buttonlabeltext default="Book Now">
+    <label description="Book Now" languagecode="1033" />
+  </buttonlabeltext>
+  <context>1</context>
+  <contextentity>
+    <logicalname>rav_appointmentbooking</logicalname>
+  </contextentity>
+  <contextvalue>rav_appointmentbooking</contextvalue>
+  <hidden>0</hidden>
+  <iscustomizable>1</iscustomizable>
+  <isdisabled>0</isdisabled>
+  <isgrouptitlehidden>0</isgrouptitlehidden>
+  <location>1</location>
+  <name>BookNow!6cb36c170cdd44bca0d5f0c3ea99e546</name>
+  <onclickeventjavascriptfunctionname>ShowReleted</onclickeventjavascriptfunctionname>
+  <onclickeventjavascriptparameters>[{"type":5}]</onclickeventjavascriptparameters>
+  <onclickeventjavascriptwebresourceid>
+    <webresourceid>15c663e0-6452-f011-bec2-7c1e523cea20</webresourceid>
+  </onclickeventjavascriptwebresourceid>
+  <onclickeventtype>2</onclickeventtype>
+  <origin>0</origin>
+  <sequence>1000100010.0000000000</sequence>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+  <type>0</type>
+  <visibilitytype>0</visibilitytype>
+</appaction>
